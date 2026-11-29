@@ -443,7 +443,7 @@ dialog button{position:fixed;top:14px;inset-inline-end:14px;width:44px;height:44
 
 <footer>
   <div class="wrap">
-    <span>© 2026 <span data-i18n="name">Ксения Берман</span> · <span data-i18n="footer_role">преподаватель английского</span></span>
+    <span>© 2026 <span data-i18n="name">Ксения Берман</span> · <span data-i18n="footer_role">преподаватель английского</span> · <a class="js-privacy" href="/privacy/" data-i18n="footer_privacy">Политика конфиденциальности</a></span>
   </div>
 </footer>
 
@@ -500,7 +500,7 @@ const T = {
     q4: "What are CELTA and DELTA?", a4: "Cambridge qualifications for English teachers. CELTA is the core one: an intensive course with teaching practice on real students — I passed it with the top grade, Pass A. DELTA is the next-level diploma for experienced teachers — I have completed Module One.",
     q5: "How do I sign up?", a5: "Message me on WhatsApp: +972 55-287-3219 or Telegram: @kseber.",
     c_eyebrow: "Contact", c_h2: "Book a free trial lesson", c_p: "Message me on WhatsApp or Telegram.",
-    footer_role: "English teacher"
+    footer_role: "English teacher", footer_privacy: "Privacy policy"
   },
   he: {
     title: "מורה לאנגלית אונליין — קסניה ברמן, CELTA",
@@ -549,7 +549,7 @@ const T = {
     q4: "מה זה CELTA ו־DELTA?", a4: "הסמכות של קיימברידג' למורים לאנגלית. CELTA היא הבסיסית: קורס אינטנסיבי עם הוראה מעשית של תלמידים אמיתיים — סיימתי אותו בציון הגבוה ביותר, Pass A. DELTA היא דיפלומה ברמה הבאה למורים מנוסים — סיימתי את המודול הראשון.",
     q5: "איך נרשמים?", a5: "כתבו לי בוואטסאפ: <bdi dir=ltr>+972 55-287-3219</bdi> או בטלגרם: <bdi dir=ltr>@kseber</bdi>",
     c_eyebrow: "צור קשר", c_h2: "הירשמו לשיעור ניסיון חינם", c_p: "כתבו לי בוואטסאפ או בטלגרם.",
-    footer_role: "מורה לאנגלית"
+    footer_role: "מורה לאנגלית", footer_privacy: "מדיניות פרטיות"
   }
 };
 const els = document.querySelectorAll('[data-i18n]');
@@ -587,6 +587,7 @@ function setLang(l, push) {
   document.querySelectorAll('.js-wa').forEach(a => a.href = 'https://wa.me/972552873219' + q);
   document.querySelectorAll('.js-tg').forEach(a => a.href = 'https://t.me/kseber' + q);
   document.querySelectorAll('.js-test').forEach(a => a.href = 'test/' + (lang === 'ru' ? '' : '?lang=' + lang));
+  document.querySelectorAll('.js-privacy').forEach(a => a.href = '/privacy/' + (lang === 'ru' ? '' : '?lang=' + lang));
   document.querySelectorAll('[data-lang]').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === lang));
   // canonical — у каждой языковой версии свой адрес (?lang=), чтобы поисковики видели три страницы
   let c = document.querySelector('link[rel=canonical]');

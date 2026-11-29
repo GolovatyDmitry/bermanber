@@ -186,7 +186,7 @@
       f_name: "Как вас зовут", f_name_ph: "Имя", f_how: "Как с вами удобнее связаться",
       ph: {telegram: ["Ваш ник в Telegram", "@username"], whatsapp: ["Номер WhatsApp", "+972 5X XXX XXXX"], email: ["Ваш email", "you@example.com"]},
       submit: "Открыть разбор",
-      privacy: "Без спама и рассылок. Напишу один раз — по вашему результату.",
+      privacy: "Без спама и рассылок. Напишу один раз — по вашему результату.", privacy_link: "Политика конфиденциальности",
       err_name: "Введите имя", err_contact: "Введите контакт", err_email: "Проверьте email",
       sending: "Отправляю…",
       full_pill: "Полный разбор · уровень ≈ {b}",
@@ -231,7 +231,7 @@
       f_name: "Your name", f_name_ph: "Name", f_how: "How should I contact you?",
       ph: {telegram: ["Your Telegram username", "@username"], whatsapp: ["WhatsApp number", "+972 5X XXX XXXX"], email: ["Your email", "you@example.com"]},
       submit: "Show my breakdown",
-      privacy: "No spam or newsletters. I’ll write once — about your result.",
+      privacy: "No spam or newsletters. I’ll write once — about your result.", privacy_link: "Privacy policy",
       err_name: "Enter your name", err_contact: "Enter your contact", err_email: "Check your email",
       sending: "Sending…",
       full_pill: "Full breakdown · level ≈ {b}",
@@ -276,7 +276,7 @@
       f_name: "איך קוראים לכם", f_name_ph: "שם", f_how: "איך הכי נוח ליצור איתכם קשר",
       ph: {telegram: ["שם המשתמש בטלגרם", "@username"], whatsapp: ["מספר וואטסאפ", "+972 5X XXX XXXX"], email: ["כתובת אימייל", "you@example.com"]},
       submit: "להציג את הניתוח",
-      privacy: "בלי ספאם ודיוורים. אכתוב פעם אחת — על התוצאה שלכם.",
+      privacy: "בלי ספאם ודיוורים. אכתוב פעם אחת — על התוצאה שלכם.", privacy_link: "מדיניות פרטיות",
       err_name: "הזינו שם", err_contact: "הזינו פרטי קשר", err_email: "בדקו את כתובת האימייל",
       sending: "שולח…",
       full_pill: "ניתוח מלא · רמה ≈ {b}",
@@ -717,7 +717,7 @@
         '<input id="g-value" type="text" dir="ltr" placeholder="@username" /></div>'+
       '<div class="err" id="g-err" hidden></div>'+
       '<button class="btn" type="submit" id="g-submit">'+L.submit+'</button>'+
-      '<p class="small" style="margin-top:12px">'+L.privacy+'</p>'+
+      '<p class="small" style="margin-top:12px">'+L.privacy+' <a href="/privacy/'+(LANG === "ru" ? "" : "?lang="+LANG)+'" target="_blank" rel="noopener">'+L.privacy_link+'</a></p>'+
     '</form>';
   }
 
