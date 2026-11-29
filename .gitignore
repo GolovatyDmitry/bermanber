@@ -1,11 +1,9 @@
-# В репозиторий (= GitHub Pages, всё публично) — только статика сайта. Сервер и заметки — локально.
+# В репозиторий (= GitHub Pages, всё публично) — только статика сайта.
+# Сервер (Worker, CRM) — в server/, у него свой закрытый git.
 README.md
-wrangler.json
-worker.mjs
-worker.check.mjs
-.assetsignore
+server/
 test/check.js
-drive-audio/
 .wrangler/
 .dev.vars
 node_modules/
+.claude/
